@@ -16,11 +16,11 @@ Based on the test results of the six team members and the provided five work dom
 
 
 Frontend Development:
-This role requires strong skills in user interface design and frontend development, typically involving the use of technologies like HTML, CSS, and JavaScript to build user-friendly interfaces. Based on the test results, members with higher scores in the SH (Shaper) and CH (Chair) roles may be more suitable for this role, as they may possess greater creativity and leadership abilities.
+This role requires strong skills in user interface design and frontend development, typically involving the use of technologies like HTML, CSS, and JavaScript to build user-friendly interfaces. Based on the test results, members with higher scores in the  CH (Chair) roles may be more suitable for this role, as they may possess greater creativity and leadership abilities.
 
 
 Backend Development:
-This role requires strong backend development skills, typically involving the use of technologies like Java, Python, Node.js to build server-side logic and interact with databases. Based on the test results, members with higher scores in the TW (Team Worker) role may be more suitable for this role, as they may excel in collaboration and communication.
+This role requires strong backend development skills, typically involving the use of technologies like Java, Python, Node.js to build server-side logic and interact with databases. Based on the test results, members with higher scores in the SH (Shaper) and TW (Team Worker) role may be more suitable for this role, as they may excel in collaboration and communication.
 
 
 Database Management:
