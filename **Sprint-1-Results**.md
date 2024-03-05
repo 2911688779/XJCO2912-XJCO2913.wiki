@@ -1,5 +1,3 @@
-
-
 **Tasks: * * (Completed?)
 -Task 1: User registration system implemented with payment options
 -Task 2: GPS data upload feature developed
