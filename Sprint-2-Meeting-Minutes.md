@@ -18,11 +18,12 @@ Meeting Agenda:
 
 6.Closing Remarks.
 
+
 Next Meeting Arrangements:
 
-Time: 18:00-19:00
+Time: 18:00-19:00
 
-Location: online
+Location: online
 
 Meeting Recorder: Xinqi Jiang
 
