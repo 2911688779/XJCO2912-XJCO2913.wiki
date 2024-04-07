@@ -4,7 +4,8 @@
 
 ### Attendees: All
 
-### Meeting Purpose: Subdivide the various functions of the project framework and propose the work required to complete each function.
+### Meeting Purpose: 
+Subdivide the various functions of the project framework and propose the work required to complete each function.
 
 ### Meeting Agenda: 
 
