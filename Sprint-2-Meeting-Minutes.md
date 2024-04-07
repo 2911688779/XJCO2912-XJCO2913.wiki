@@ -1,10 +1,12 @@
-# Meeting Time: 18:00-19:00
+## Sprint 2 Meeting Minutes
 
-## Attendees: All
+### Meeting Time: 18:00-19:00
 
-Meeting Purpose: Subdivide the various functions of the project framework and propose the work required to complete each function.
+### Attendees: All
 
-## Meeting Agenda: 
+### Meeting Purpose: Subdivide the various functions of the project framework and propose the work required to complete each function.
+
+### Meeting Agenda: 
 
 1.Summarize the completion rate of the last plan.
 
@@ -19,11 +21,12 @@ Meeting Purpose: Subdivide the various functions of the project framework and pr
 6.Closing Remarks.
 
 
-## Next Meeting Arrangements:
+### Next Meeting Arrangements:
 
 Time: 18:00-19:00
 
 Location: online
+
 
 Meeting Recorder: Xinqi Jiang
 
