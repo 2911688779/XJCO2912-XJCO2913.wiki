@@ -10,10 +10,7 @@ Task1：Map Integration:
 
 Task2：Motion Tracking:
 （1）Determine the motion tracking requirements and objectives.
-（2）Select suitable motion tracking libraries or frameworks (e.g., OpenCV, TensorFlow).
-（3）Develop algorithms to track motion based on user input or device sensors.
-（4）Implement motion tracking features such as gesture recognition or object tracking.
-（5）Conduct thorough testing to verify the accuracy and reliability of motion tracking.
+（2）Conduct thorough testing to verify the accuracy and reliability of motion tracking.
 
 Task3：Social Sharing:
 （1）Define the social sharing capabilities required for the application (e.g., sharing achievements, content).
