@@ -12,10 +12,15 @@
 
 **Meeting Agenda:**
 1.Summarize the functional completion degree of the previous stage
+
 2.Introduce the main work of this conference
+
 3.Discuss how to improve and integrate functions
+
 4.task allocation 
+
 5.Next Meeting Arrangements
+
 6.Closing Remarks
 
 ### Next Meeting Arrangements:
