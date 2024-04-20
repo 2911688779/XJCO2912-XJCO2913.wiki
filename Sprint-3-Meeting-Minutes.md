@@ -10,6 +10,7 @@
 
 **Meeting Purpose:** Discuss how to refine each function and integrate the functions together, in order to form a more complete program. Different warehouses have also been set up to version control the front and back ends.
 
+
 **Meeting Agenda:**
 
 1.Summarize the functional completion degree of the previous stage
@@ -18,7 +19,7 @@
 
 3.Discuss how to improve and integrate functions
 
-4.task allocation 
+4.Task allocation 
 
 5.Next Meeting Arrangements
 
@@ -33,4 +34,5 @@
 **Location:** online
 
 **Meeting Recorder:** Xiaohong Li
+
 **Notes:** None
