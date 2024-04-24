@@ -1,8 +1,8 @@
 # Interface Modification
-## The optimization of user homepage and moment page is not yet completed.
+The optimization of user homepage and moment page is not yet completed.
 
 # Review Completed Features
-## Assess all functionalities completed in previous sprints.
+Assess all functionalities completed in previous sprints.
 Identify any remaining bugs or issues that need addressing.
 
 # Quality Assurance and Testing
