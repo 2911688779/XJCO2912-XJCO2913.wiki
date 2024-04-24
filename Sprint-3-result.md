@@ -25,4 +25,4 @@
 
 ###  Task4：Create a new front-end warehouse
 
-（1）Separate the front-end and back-end warehouses to avoid environmental confusion
+（1）Separate the front-end and back-end repositories to avoid environmental confusion
