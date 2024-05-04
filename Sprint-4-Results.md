@@ -9,7 +9,9 @@
 ## Review Completed Features
 
 1.Beautify the page layout: Each functional module is clear at a glance, so that users in the operation process more easily.
+
 2.Optimize the map module: On the map, the user's movement trajectory will be updated in real time to obtain more accurate movement data.
+
 3.Strengthen social functions: Users can interact with their friends on the platform, share their sports experience, encourage each other, and make progress together.
 
 ## Quality Assurance and Testing
