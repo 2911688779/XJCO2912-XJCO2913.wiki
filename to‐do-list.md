@@ -25,3 +25,5 @@ ID	Description	Type
 12	Allow a user to “friend” other users	√
 
 13	Allow friend groups to view shared data on a map	√
+
+14      Android end    √
