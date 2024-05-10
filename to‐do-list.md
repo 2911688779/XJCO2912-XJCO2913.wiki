@@ -4,15 +4,15 @@ ID	Description	Type
 
 2	Display pricing information to users√
 
-3	Display users’ GPS route data on a map	√   （But there are some issues, it would be best to modify them）
+3	Display users’ GPS route data on a map	√   
 
 4	Display multiple user routes on the same map	√
 
-5	Allow owner to display user data	×
+5	Allow owner to display user data	√
 
 6	Allow owner to display future revenue data at a weekly level for up to 1 year ahead	√
 
-7	Allow user to download their GPS data	×
+7	Allow user to download their GPS data	√
 
 8	Provide a responsive user interface	√
 
